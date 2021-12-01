@@ -7,8 +7,26 @@ En este momento tendrás que crear un usuario con las siguientes credenciales:
 
 Otra alternativa es modificar las credenciales en el archivo /funciones/funciones.php
 
+Paleta de colores:
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/paleta_colores.PNG|alt=octocat]]
+
 Wireframes:
-[Project Presentation](https://github.com/g-alpi/D-D/blob/implemantacion/Wireframe_D-D.pdf "Project Presentation PDF")
+homepage
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_home.PNG|alt=octocat]]
+
+dashboard
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_dashboard.PNG|alt=octocat]]
+
+formulario de creación de personaje
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_1.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_2.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_3.PNG|alt=octocat]]
+
+ficha
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/ficha.PNG|alt=octocat]]
+
+
+
 
 Diagrama de la base de datos:
 
