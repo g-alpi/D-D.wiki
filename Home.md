@@ -18,9 +18,9 @@ dashboard
 [[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_dashboard.PNG|alt=octocat]]
 
 formulario de creación de personaje
-[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_1.PNG|alt=octocat]]
-[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_2.PNG|alt=octocat]]
-[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes__formulario_pj_3.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_formulario_pj_1.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_formulario_pj_2.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_formulario_pj_3.PNG|alt=octocat]]
 
 ficha
 [[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/ficha.PNG|alt=octocat]]
