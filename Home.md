@@ -37,3 +37,5 @@ Diagrama de la base de datos:
 Diagrama de flujo algoritmo:
 
 [[https://github.com/g-alpi/D-D/blob/implemantacion/algoritmo/Algoritmo%20D%26D%205.png|alt=octocat]]
+
+[Para visualizar mejor la imagen](https://github.com/g-alpi/D-D/blob/implemantacion/algoritmo/Algoritmo%20D%26D%205.png "Project Presentation PDF")
