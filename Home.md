@@ -33,3 +33,7 @@ ficha
 Diagrama de la base de datos:
 
 [[https://github.com/g-alpi/D-D/blob/implemantacion/BBDD/diagrama_BBDD.PNG|alt=octocat]]
+
+Diagrama de flujo algoritmo:
+
+[[https://github.com/g-alpi/D-D/blob/implemantacion/algoritmo/Algoritmo%20D%26D%205.png|alt=octocat]]
