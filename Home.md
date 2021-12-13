@@ -15,7 +15,7 @@ homepage
 [[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_home.PNG|alt=octocat]]
 
 dashboard
-[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_dashboard.PNG|alt=octocat]]
+[[https://github.com/g-alpi/D-D/blob/implemantacion/documentacion/paleta_colores/wireframes_dashboard.pdf|alt=octocat]]
 
 formulario de creación de personaje
 
